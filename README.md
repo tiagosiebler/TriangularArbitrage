@@ -22,18 +22,25 @@ Or buy me coffee using any of these:
 
 ## Related projects
 
-Check out my related projects:
+Check out our JavaScript, TypeScript, and Node.js SDKs for crypto exchange APIs at [siebly.io](https://siebly.io/) ([siebly.com](https://siebly.com/)):
 
-- Try my Node.js SDKs for exchange APIs:
-  - [binance](https://www.npmjs.com/package/binance)
-  - [bybit-api](https://www.npmjs.com/package/bybit-api)
-  - [okx-api](https://www.npmjs.com/package/okx-api)
-  - [bitget-api](https://www.npmjs.com/package/bitget-api)
-  - [ftx-api](https://www.npmjs.com/package/ftx-api)
-- Try my misc utilities:
-  - [orderbooks](https://www.npmjs.com/package/orderbooks)
-- Check out my examples:
-  - [awesome-crypto-examples](https://github.com/tiagosiebler/awesome-crypto-examples)
+- Documentation: [Siebly SDK Documentation](https://docs.siebly.com/)
+- Active REST API & WebSocket SDKs on npm and GitHub:
+  - [@siebly/hyperliquid-api](https://www.npmjs.com/package/@siebly/hyperliquid-api) ([GitHub](https://github.com/sieblyio/hyperliquid-api) | [Docs](https://docs.siebly.com/hyperliquid/))
+  - [binance](https://www.npmjs.com/package/binance) ([GitHub](https://github.com/sieblyio/binance) | [Docs](https://docs.siebly.com/binance/))
+  - [bybit-api](https://www.npmjs.com/package/bybit-api) ([GitHub](https://github.com/sieblyio/bybit-api) | [Docs](https://docs.siebly.com/bybit/))
+  - [okx-api](https://www.npmjs.com/package/okx-api) ([GitHub](https://github.com/sieblyio/okx-api) | [Docs](https://docs.siebly.com/okx/))
+  - [bitget-api](https://www.npmjs.com/package/bitget-api) ([GitHub](https://github.com/sieblyio/bitget-api) | [Docs](https://docs.siebly.com/bitget/))
+  - [kucoin-api](https://www.npmjs.com/package/kucoin-api) ([GitHub](https://github.com/sieblyio/kucoin-api) | [Docs](https://docs.siebly.com/kucoin/))
+  - [gateio-api](https://www.npmjs.com/package/gateio-api) ([GitHub](https://github.com/sieblyio/gateio-api) | [Docs](https://docs.siebly.com/gateio/))
+  - [coinbase-api](https://www.npmjs.com/package/coinbase-api) ([GitHub](https://github.com/sieblyio/coinbase-api) | [Docs](https://docs.siebly.com/coinbase/))
+  - [@siebly/kraken-api](https://www.npmjs.com/package/@siebly/kraken-api) ([GitHub](https://github.com/sieblyio/kraken-api) | [Docs](https://docs.siebly.com/kraken/))
+  - [@siebly/htx-api](https://www.npmjs.com/package/@siebly/htx-api) ([GitHub](https://github.com/sieblyio/htx-api) | [Docs](https://docs.siebly.com/htx/))
+- Utilities:
+  - [orderbooks](https://www.npmjs.com/package/orderbooks) ([GitHub](https://github.com/sieblyio/orderbooks))
+  - [accountstate](https://www.npmjs.com/package/accountstate) ([GitHub](https://github.com/sieblyio/accountstate))
+- Examples:
+  - [awesome-crypto-examples](https://github.com/sieblyio/awesome-crypto-examples)
 
 ## Setup
 
